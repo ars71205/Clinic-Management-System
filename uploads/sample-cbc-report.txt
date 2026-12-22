@@ -1,0 +1,12 @@
+DR. LAL DIAGNOSTIC LABS - SAMPLE REPORT
+=======================================
+Patient: Aarav Verma (Age: 34 / Male)
+Date: 2026-12-09
+Test: Complete Blood Count (CBC) & Fasting Blood Sugar
+---------------------------------------
+Hemoglobin:       14.2 g/dL   (Ref: 13.0 - 17.0)
+Total WBC Count:  7,400 /uL   (Ref: 4,000 - 11,000)
+Platelet Count:   2.45 Lakh   (Ref: 1.50 - 4.50 Lakh)
+Fasting Glucose:  98 mg/dL    (Ref: 70 - 100 mg/dL)
+---------------------------------------
+Impression: All parameters within normal limits.
