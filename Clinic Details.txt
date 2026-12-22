@@ -1,7 +1,0 @@
-App password: tofo fbqz ttfa jqmg
-
-Turse DB URL: 
-
-Turso Auth Token: eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3OTcyMzE2NDksImlkIjoiMDFhMjczNDItZGUwMS03M2M2LTk1ZTgtMTAzODQ4MWU4NjJlIiwia2lkIjoiOVpDSjRBR2xkdDBSNjQ4U3NLQ1VFbktNaURBVDJfQnAyMUVvMFliRU53YyIsInJpZCI6ImY4OGYwM2ZlLTc0YjctNDdhZS1hNTQxLWQyOTc4NDU1NTAxMCJ9.8uqa1KvYGXxhbGGrP6OvWULTxQ5f4j1XzMgccIQsj4qK_Opd0aVbXDfH79yc9__YGwYesSOTRzeHLGuoOiZcCg
-libsql://clinicdemodb-kyubatau98.aws-ap-south-1.turso.io
-
